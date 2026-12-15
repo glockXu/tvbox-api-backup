@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-14 06:57:09",
+  "time": "2026-12-15 13:16:46",
   "output_dir": "/home/runner/work/tvbox-api-backup/tvbox-api-backup/ry",
   "total": 8,
   "success": 5,
@@ -7,8 +7,9 @@
     {
       "name": "潇洒下载",
       "url": "https://9877.kstore.space/single.json",
-      "file": "./ry/潇洒下载.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 403"
     },
     {
       "name": "奇奇下载",
@@ -33,9 +34,8 @@
     {
       "name": "柒豪下载",
       "url": "https://raw.gitcode.com/qihao/qihaoyyds/raw/main/版本.json",
-      "file": null,
-      "ok": false,
-      "error": "all failed: HTTP 418"
+      "file": "./ry/柒豪下载.json",
+      "ok": true
     },
     {
       "name": "天神下载",
